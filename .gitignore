@@ -1,0 +1,44 @@
+# ===============================
+# Python
+# ===============================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+
+# Virtual Environments
+venv/
+env/
+backend/env/
+
+# ===============================
+# Machine Learning / AI
+# ===============================
+models/
+datasets/
+*.h5
+*.pkl
+*.pt
+*.onnx
+
+# ===============================
+# Logs & Temp
+# ===============================
+*.log
+*.tmp
+
+# ===============================
+# Frontend (React / Vite)
+# ===============================
+node_modules/
+dist/
+build/
+
+# ===============================
+# OS / Editor
+# ===============================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
